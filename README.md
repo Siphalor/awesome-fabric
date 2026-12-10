@@ -86,7 +86,7 @@ The following symbols are used in this list:
 
 ### Configs
 
-- [Cloth Config](https://github.com/shedaniel/ClothConfig/) [`🏰`](https://modrinth.com/mod/cloth-config) `🔝 26.3` - A full-fledged, annotation-based configuration library. ([Wiki](https://shedaniel.gitbook.io/cloth-config/)) `Apache-2.0`
+- [Cloth Config](https://github.com/shedaniel/ClothConfig/) [`🏰`](https://modrinth.com/mod/cloth-config) `🔝 26.4` - A full-fledged, annotation-based configuration library. ([Wiki](https://shedaniel.gitbook.io/cloth-config/)) `Apache-2.0`
 - [oωo (owo-lib)](https://github.com/glisco03/owo-lib) [`🏰`](https://modrinth.com/mod/owo-lib) `🔝 26.2` - Another annotation-based full config library ([Wiki](https://docs.wispforest.io/owo/config)) `MIT`
 
 ### Data Parsing, Loading & Generation
@@ -115,11 +115,11 @@ The following symbols are used in this list:
 ### GUIs & Menus
 
 - [SpruceUI](https://github.com/LambdAurora/SpruceUI) - Utilities for creating GUIs. `MIT`
-- [Main Menu Credits](https://github.com/isXander/main-menu-credits) [`🏰`](https://modrinth.com/mod/main-menu-credits) `🔝 26.3` - Adds a way of adding information to the user's title screen. ([Wiki](https://github.com/isXander/main-menu-credits/wiki/Usage)) `LGPL-3.0-only`
+- [Main Menu Credits](https://github.com/isXander/main-menu-credits) [`🏰`](https://modrinth.com/mod/main-menu-credits) `🔝 26.4` - Adds a way of adding information to the user's title screen. ([Wiki](https://github.com/isXander/main-menu-credits/wiki/Usage)) `LGPL-3.0-only`
 
 ### Input Methods & Keybinds
 
-- [The Sisterhood of Amecs](https://github.com/Siphalor/amecs) [`🏰`](https://modrinth.com/mod/amecs) `🔝 26.3 / 26.4-snapshot-8` - Various key binding related features such as key modifiers, multiple shortcuts per binding, priority key bindings or key binding descriptions `Apache-2.0`
+- [The Sisterhood of Amecs](https://github.com/Siphalor/amecs) [`🏰`](https://modrinth.com/mod/amecs) `🔝 26.4 / 26.4-snapshot-8` - Various key binding related features such as key modifiers, multiple shortcuts per binding, priority key bindings or key binding descriptions `Apache-2.0`
 
 ### Inventory & Transfer Systems
 
@@ -151,7 +151,7 @@ The following symbols are used in this list:
 
 ### Server-Side Only
 
-- [Polymer](https://github.com/Patbox/polymer) [`🏰`](https://modrinth.com/mod/polymer) `🔝 26.3 / 26.4-rc-1` - A collection of libraries allowing more seamlessly developing mods that run server-side only. ([Wiki](https://polymer.pb4.eu/latest/)) `LGPL-3.0-only`
+- [Polymer](https://github.com/Patbox/polymer) [`🏰`](https://modrinth.com/mod/polymer) `🔝 26.4 / 26.4-rc-1` - A collection of libraries allowing more seamlessly developing mods that run server-side only. ([Wiki](https://polymer.pb4.eu/latest/)) `LGPL-3.0-only`
 
 ### Visual, Models, Rendering & Animation
 
